@@ -1,0 +1,36 @@
+{
+    "logs": [
+        "Played audios\\Stromae - Alors On Danse (Dubdogz Remix) (Bass Boosted).mp3 for 5 sec",
+        "Played audios\\UEFA Champions League Anthem.mp3 for 41 sec"
+    ],
+    "audios": [
+        {
+            "filename": "audios\\Ionut Cercel - Made in Romania.wav",
+            "type": "wav",
+            "duration": 243,
+            "play_count": 0,
+            "listened_time": 0
+        },
+        {
+            "filename": "audios\\Stromae - Alors On Danse (Dubdogz Remix) (Bass Boosted).mp3",
+            "type": "mp3",
+            "duration": 298,
+            "play_count": 1,
+            "listened_time": 5
+        },
+        {
+            "filename": "audios\\UEFA Champions League Anthem.mp3",
+            "type": "mp3",
+            "duration": 41,
+            "play_count": 1,
+            "listened_time": 41
+        },
+        {
+            "filename": "audios\\UEFA Europa League Anthem.wav",
+            "type": "wav",
+            "duration": 41,
+            "play_count": 0,
+            "listened_time": 0
+        }
+    ]
+}
